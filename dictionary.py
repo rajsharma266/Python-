@@ -47,19 +47,68 @@
 
 
 
-#return all values
+# #return all values
+
+# stock={
+#     'company':'sdkdk',
+#     'prices':12
+# }
+# print(stock.items())
+
+
+# #values
+
+# stock={
+#     'company':'sdkdk',
+#     'prices':12
+# }
+# print(stock.items())
+
+#keys
 
 stock={
     'company':'sdkdk',
     'prices':12
 }
-print(stock.items())
 
+print(list((stock.values())))
 
-#values
+#clear
 
 stock={
-    'company':'cyntaxa',
-    'prices':12
+    'company':'wioe',
+    'prices':4
 }
-print(stock.values())
+stock.clear()
+print(stock) 
+
+
+s = "hello world hello python world hello"
+
+words = s.split()
+freq = {}
+
+for word in words:
+    if word in freq:
+        freq[word] += 1
+    else:
+        freq[word] = 1
+
+print(freq)
+
+
+
+
+
+
+str="this is the arya clg "
+word=str.split()
+freq={}
+
+for i in word:
+    if i in freq:
+        freq[i]+=1
+    else:
+        freq[i]=1
+
+print(freq)
